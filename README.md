@@ -2,17 +2,17 @@
 
 Forward test of Kalshi strategies: forecast-free rules on weather, econ and a diversified non-sports basket (rules in [strategies.py](paper/strategies.py)), plus the experiments below.
 
-## Summary (as of 2026-12-13)
+## Summary (as of 2026-12-14)
 
 | Metric | Value |
 |---|--:|
-| 🔴 Total P&L | **$-16.33** over 2613 fills |
+| 🔴 Total P&L | **$-15.51** over 2640 fills |
 | 🔴 P&L / contract | -0.6¢ |
 | Win rate | 74% |
 | Profit factor | 0.96 |
 | Max drawdown | -$40.56 |
-| Sharpe (ann.) | -1.61 |
-| 🔴 Today | $-0.85 (28 fills) |
+| Sharpe (ann.) | -1.51 |
+| 🟢 Today | $+0.82 (27 fills) |
 
 Full dashboard: https://functionalleaf.github.io/kalshi-weather/
 
@@ -20,8 +20,8 @@ Full dashboard: https://functionalleaf.github.io/kalshi-weather/
 
 | Experiment | Data | Status |
 |---|--:|--:|
-| Liquidity rewards (`lip.py`), 300/side on watchlist | 667 runs / ~33h | rewards $24,172.02, fills $-56,269.62 (355007 settled, 68959.9 open) → **net $-32,097.60** |
-| S&P/Nasdaq cross-series arb (`consistency.py`) | 521 runs | 0 arbs after fees, best edge -0.0¢ |
+| Liquidity rewards (`lip.py`), 300/side on watchlist | 675 runs / ~33h | rewards $24,542.50, fills $-56,395.23 (356127 settled, 69687.1 open) → **net $-31,852.73** |
+| S&P/Nasdaq cross-series arb (`consistency.py`) | 529 runs | 1 arbs after fees, best edge +1.0¢ |
 | Kalshi vs Polymarket sports (`xvenue.py`) | 205 runs | 12928 team quotes, 0 buy-Kalshi arbs after fees |
 
 ## Scoreboard
@@ -30,14 +30,14 @@ Full dashboard: https://functionalleaf.github.io/kalshi-weather/
 |---|--:|--:|--:|--:|--:|
 | `bump` 24h | 1 | +29.0¢ | — | $+0.29 | collecting (1/100) |
 | `bump` 30h | 2 | +22.0¢ | — | $+0.44 | collecting (2/100) |
-| `fade_move` 18h | 69 | +0.3¢ | -11.8¢ to +14.1¢ | $+0.21 | collecting (69/100) |
-| `fade_move` 24h | 88 | -0.2¢ | -10.3¢ to +10.6¢ | $-0.18 | collecting (88/100) |
+| `fade_move` 18h | 70 | +0.9¢ | -10.8¢ to +14.7¢ | $+0.62 | collecting (70/100) |
+| `fade_move` 24h | 90 | -1.0¢ | -12.6¢ to +9.6¢ | $-0.86 | collecting (90/100) |
 | `fade_move` 30h | 65 | -6.0¢ | -17.2¢ to +6.6¢ | $-3.87 | collecting (65/100) |
-| `fav_longshot` 18h | 373 | -2.8¢ | -8.1¢ to +2.3¢ | $-10.52 | no edge yet (CI spans 0) |
-| `fav_longshot` 24h | 385 | +2.1¢ | -2.5¢ to +6.1¢ | $+8.12 | no edge yet (CI spans 0) |
+| `fav_longshot` 18h | 381 | -2.9¢ | -7.5¢ to +2.1¢ | $-11.01 | no edge yet (CI spans 0) |
+| `fav_longshot` 24h | 398 | +2.4¢ | -2.0¢ to +6.7¢ | $+9.43 | no edge yet (CI spans 0) |
 | `fav_longshot` 30h | 388 | -0.1¢ | -4.1¢ to +3.8¢ | $-0.23 | no edge yet (CI spans 0) |
-| `follow_move` 18h | 71 | -4.6¢ | -18.2¢ to +9.9¢ | $-3.25 | collecting (71/100) |
-| `follow_move` 24h | 92 | +0.1¢ | -11.0¢ to +11.6¢ | $+0.13 | collecting (92/100) |
+| `follow_move` 18h | 72 | -5.1¢ | -18.9¢ to +9.6¢ | $-3.65 | collecting (72/100) |
+| `follow_move` 24h | 94 | +0.9¢ | -9.3¢ to +12.6¢ | $+0.80 | collecting (94/100) |
 | `follow_move` 30h | 66 | +1.0¢ | -11.4¢ to +12.7¢ | $+0.67 | collecting (66/100) |
 | `overround` 18h | 45 | +7.3¢ | -0.7¢ to +14.3¢ | $+3.27 | collecting (45/100) |
 | `overround` 24h | 32 | +2.3¢ | -11.4¢ to +13.7¢ | $+0.74 | collecting (32/100) |
@@ -54,6 +54,7 @@ Full dashboard: https://functionalleaf.github.io/kalshi-weather/
 
 ## Daily reports
 
+- [2026-12-14](paper/reports/2026-12-14.md)
 - [2026-12-13](paper/reports/2026-12-13.md)
 - [2026-12-12](paper/reports/2026-12-12.md)
 - [2026-12-11](paper/reports/2026-12-11.md)
@@ -67,4 +68,3 @@ Full dashboard: https://functionalleaf.github.io/kalshi-weather/
 - [2026-12-02](paper/reports/2026-12-02.md)
 - [2026-12-01](paper/reports/2026-12-01.md)
 - [2026-11-30](paper/reports/2026-11-30.md)
-- [2026-11-29](paper/reports/2026-11-29.md)
