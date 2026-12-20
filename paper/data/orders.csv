@@ -10292,3 +10292,4 @@ logged_utc,log_ts,hours_to_close,rule,H,series,event,ticker,side,price,bid,ask,m
 2026-12-20T15:05:00+00:00,1797779100,6.92,sell_longshot_div,6,KXBTCD,KXBTCD-26DEC2017,,none,,,,
 2026-12-20T15:05:00+00:00,1797779100,6.92,sell_longshot_div,6,KXETHD,KXETHD-26DEC2017,KXETHD-26DEC2017-T1589.99,sell_yes,0.04,0.03,0.04,0.035
 2026-12-20T15:05:00+00:00,1797779100,6.92,sell_longshot_div,6,KXETHD,KXETHD-26DEC2017,,none,,,,
+2026-12-20T16:05:00+00:00,1797782700,12.9,sell_longshot,12,KXAAAGASD,KXAAAGASD-26DEC21,,none,,,,
